@@ -115,9 +115,20 @@ python app/app.py   # http://127.0.0.1:7860
 
 ## Weights
 
-The 236M checkpoint is 2.84 GB, so it is **not stored in Git**. It will be published on Hugging Face
-(this section will be updated with the link). Loading code expects a `.pt` file saved by `src/train.py`
-with keys `model`, `optimizer`, `step`, `model_config`, `args`, `best_val`.
+Download: **[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** — 459 MB, bfloat16, weights only (no optimizer state).
+
+```python
+import sys, torch
+sys.path.insert(0, "src")
+from model import Cauliflower, ModelConfig
+ck = torch.load("cauliflower-v3-bf16.pt", map_location="cpu", weights_only=False)
+model = Cauliflower(ModelConfig(**ck["model_config"]))
+model.load_state_dict(ck["model"])   # casts bf16 -> fp32 automatically
+model.eval()
+```
+
+The full training checkpoint (2.84 GB, with optimizer state) is available on request; a Hugging Face mirror
+will be linked here once published.
 
 ## Limitations
 

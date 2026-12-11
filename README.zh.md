@@ -79,7 +79,19 @@ python app/app.py   # http://127.0.0.1:7860
 
 ## 权重
 
-236M 的 checkpoint 有 2.84 GB，**不放进 Git**。会发布到 Hugging Face（链接待更新）。
+下载：**[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** —— 459 MB，bfloat16，仅权重（不含优化器状态）。
+
+```python
+import sys, torch
+sys.path.insert(0, "src")
+from model import Cauliflower, ModelConfig
+ck = torch.load("cauliflower-v3-bf16.pt", map_location="cpu", weights_only=False)
+model = Cauliflower(ModelConfig(**ck["model_config"]))
+model.load_state_dict(ck["model"])   # 自动把 bf16 转成 fp32
+model.eval()
+```
+
+完整训练 checkpoint（2.84 GB，含优化器）可按需提供；Hugging Face 镜像发布后会在这里补链接。
 
 ## 限制
 
