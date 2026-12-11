@@ -96,6 +96,7 @@ scripts/    cleaning, corpus build, tokenization, evaluation, benchmarks, SFT
 app/        local Flask chat UI (no external services)
 reports/    technical report (EN + ZH) and benchmark tables
 docs/figs/  figures used in the report
+docs/      Modular Specialist AI concept note (roadmap)
 ```
 
 ## Quick start
@@ -115,7 +116,7 @@ python app/app.py   # http://127.0.0.1:7860
 
 ## Weights
 
-Download: **[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** — 459 MB, bfloat16, weights only (no optimizer state).
+Hugging Face mirror: **[https://huggingface.co/piecuzwhynot/Brassica-Cauliflower-V3](https://huggingface.co/piecuzwhynot/Brassica-Cauliflower-V3)**\n\nDownload: **[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** — 459 MB, bfloat16, weights only (no optimizer state).
 
 ```python
 import sys, torch

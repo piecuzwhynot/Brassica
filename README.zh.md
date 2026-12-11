@@ -79,7 +79,7 @@ python app/app.py   # http://127.0.0.1:7860
 
 ## 权重
 
-下载：**[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** —— 459 MB，bfloat16，仅权重（不含优化器状态）。
+Hugging Face 镜像：**[https://huggingface.co/piecuzwhynot/Brassica-Cauliflower-V3](https://huggingface.co/piecuzwhynot/Brassica-Cauliflower-V3)**\n\n下载：**[cauliflower-v3-bf16.pt](https://github.com/piecuzwhynot/Brassica/releases/download/v1.0-cauliflower-v3/cauliflower-v3-bf16.pt)** —— 459 MB，bfloat16，仅权重（不含优化器状态）。
 
 ```python
 import sys, torch
