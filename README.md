@@ -3,7 +3,7 @@
 **A 236M-parameter language model trained from scratch on a single consumer GPU budget.**
 
 Brassica is a from-scratch language-model project. `Cauliflower` is the current model in the family
-(Cauliflower → Broccoli → Romanesco). No pretrained weights, no distillation API, no borrowed checkpoints:
+(Cauliflower → Broccoli → Romanesco). No pretrained weights, no borrowed checkpoints:
 the architecture, tokenizer, data pipeline and training loop are all in this repository.
 
 This is a research/learning project, not a product. It is **good at short empathetic conversation** and
