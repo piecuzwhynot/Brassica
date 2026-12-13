@@ -1,6 +1,6 @@
 # Brassica — Cauliflower-0
 
-**A 236M-parameter language model trained from scratch on a single consumer GPU budget.**
+**A 236M-parameter language model trained from scratch on a single consumer GPU budget and Google Colab GPUs.**
 
 Brassica is a from-scratch language-model project. `Cauliflower` is the current model in the family
 (Cauliflower → Broccoli → Romanesco). No pretrained weights, no borrowed checkpoints:
