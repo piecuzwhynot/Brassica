@@ -1,0 +1,32 @@
+{
+  "hellaswag": {
+    "acc": 33.5,
+    "n": 200
+  },
+  "arc_easy": {
+    "acc": 18.5,
+    "n": 200
+  },
+  "winogrande": {
+    "acc": 50.5,
+    "n": 200
+  },
+  "openbookqa": {
+    "acc": 30.5,
+    "n": 200
+  },
+  "sciq": {
+    "acc": 26.0,
+    "n": 200
+  },
+  "boolq": {
+    "acc": 39.0,
+    "n": 200
+  },
+  "_meta": {
+    "ckpt": "D:\\Cauliflower 1 V3\\ckpt_best.pt",
+    "limit": 200,
+    "block": 512,
+    "minutes": 2.8
+  }
+}

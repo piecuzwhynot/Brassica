@@ -99,6 +99,13 @@ docs/figs/  figures used in the report
 docs/      Modular Specialist AI concept note (roadmap)
 ```
 
+## More
+
+- [File index](docs/file-index.md) - where every file lives (local, Drive, iCloud)
+- [Persona / tone card](docs/persona.md)
+- [V3.1 recipe](docs/v3.1-recipe.md)
+- [Gold set baseline](docs/gold-base-v3.json)
+
 ## Quick start
 
 ```bash

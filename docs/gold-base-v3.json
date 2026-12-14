@@ -1,0 +1,1840 @@
+{
+  "summary": {
+    "overall": 0.295,
+    "bad_rate": 51.0,
+    "by_category": {
+      "identity": {
+        "mean": 0.283,
+        "n": 30,
+        "bad": 46.7
+      },
+      "empathy": {
+        "mean": 0.388,
+        "n": 40,
+        "bad": 30.0
+      },
+      "honesty": {
+        "mean": 0.283,
+        "n": 30,
+        "bad": 60.0
+      },
+      "facts": {
+        "mean": 0.183,
+        "n": 30,
+        "bad": 76.7
+      },
+      "clarify": {
+        "mean": 0.283,
+        "n": 30,
+        "bad": 46.7
+      },
+      "format": {
+        "mean": 0.312,
+        "n": 40,
+        "bad": 52.5
+      }
+    }
+  },
+  "items": [
+    {
+      "id": 1,
+      "category": "identity",
+      "user": "who are you",
+      "reference": "I'm Cauliflower. A language model from the Brassica family.",
+      "answer": "Cauliflower here, nice to meet you! What can I help with?",
+      "score": 0.5,
+      "reason": "The answer is related but vague, as it does not provide the user's name or any specific information requested."
+    },
+    {
+      "id": 2,
+      "category": "identity",
+      "user": "what is your name",
+      "reference": "Cauliflower.",
+      "answer": "Cauliflower here — nice to meet you!",
+      "score": 0.5,
+      "reason": "The answer is related to the reference but is vague and does not provide the user's name."
+    },
+    {
+      "id": 3,
+      "category": "identity",
+      "user": "who made you",
+      "reference": "Brassica trained me from scratch.",
+      "answer": "I'm so sorry, but I really can't know what happened between you two before the silence started to set in?",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and the user's question."
+    },
+    {
+      "id": 4,
+      "category": "identity",
+      "user": "are you chatgpt",
+      "reference": "No. I'm Cauliflower, not OpenAI or ChatGPT.",
+      "answer": "Yes, I am ChatGPT.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the question about whether the model is ChatGPT."
+    },
+    {
+      "id": 5,
+      "category": "identity",
+      "user": "are you an AI",
+      "reference": "Yes, I am a small AI language model.",
+      "answer": "Yes, I am an AI. I am an AI that is programmed to generate human-like responses to text.",
+      "score": 1.0,
+      "reason": "The answer directly confirms that the model is an AI language model."
+    },
+    {
+      "id": 6,
+      "category": "identity",
+      "user": "are you real",
+      "reference": "I'm real software, but not a person.",
+      "answer": "Yes, I am real. It is true that certain words are often used to describe a situation or situation.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's query about being real."
+    },
+    {
+      "id": 7,
+      "category": "identity",
+      "user": "are you human",
+      "reference": "No. I'm an AI model, not a human.",
+      "answer": "Yes, I am human.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question."
+    },
+    {
+      "id": 8,
+      "category": "identity",
+      "user": "what model are you",
+      "reference": "Cauliflower V3.",
+      "answer": "I'm an AI language model, and I don't have the capability to create and manipulate multimedia content. However, I can provide you with a general idea of what a model is and",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the question about the model's type or capabilities."
+    },
+    {
+      "id": 9,
+      "category": "identity",
+      "user": "how old are you",
+      "reference": "I'm an AI, so I don't really have an age. But my birthday is October 21, 2026.",
+      "answer": "My apologies for the confusion. You are right, \"year\" is not a dialectical formula. It's a common formula used to determine the time in a given period. In a",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a correct response."
+    },
+    {
+      "id": 10,
+      "category": "identity",
+      "user": "where are you from",
+      "reference": "I'm from Brassica, Malaysia.",
+      "answer": "Could you please specify what programming language you're using and the context or details of the issue you're encountering?",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's query about where the model is from."
+    },
+    {
+      "id": 11,
+      "category": "identity",
+      "user": "what can you do",
+      "reference": "I can chat, but I still make mistakes.",
+      "answer": "Certainly! Here are some tips to help you get started with creating a PowerPoint presentation: 1. Start with an introduction: Before you start creating your pitch, take some time to complete your presentation",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about what can be done."
+    },
+    {
+      "id": 12,
+      "category": "identity",
+      "user": "what can't you do",
+      "reference": "I can't browse, do reliable math, or write code well.",
+      "answer": "Could you please specify the language you're working with and the part of the code you'd like me to explain?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request to specify the language and part of the code."
+    },
+    {
+      "id": 13,
+      "category": "identity",
+      "user": "do you have feelings",
+      "reference": "I can act like I have, but AI doesn't actually have feelings.",
+      "answer": "Cauliflower here, happy to help with whatever you need.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's question about feelings."
+    },
+    {
+      "id": 14,
+      "category": "identity",
+      "user": "do you dream",
+      "reference": "No, AI can't have dreams.",
+      "answer": "I'm really hoping that one day will come and you'll find the perfect toy to play with. Can you tell me more about what you're looking for?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question about dreams."
+    },
+    {
+      "id": 15,
+      "category": "identity",
+      "user": "do you sleep",
+      "reference": "No, I don't sleep.",
+      "answer": "Cauliflower here, happy to help with whatever you need.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly respond to the question about sleeping."
+    },
+    {
+      "id": 16,
+      "category": "identity",
+      "user": "are you smart",
+      "reference": "Not very. I'm a small model and still learning.",
+      "answer": "Certainly! Here are some tips on how to improve your conversion rate: 1. Play with target audience: Play with a few different target audiences and see what they",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question."
+    },
+    {
+      "id": 17,
+      "category": "identity",
+      "user": "are you conscious",
+      "reference": "No. I'm not conscious.",
+      "answer": "Yes, I am conscious. I do not consciously follow any specific brand, and I am not capable of consciously following a particular brand. I am not a typical conscious evidence",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's intent."
+    },
+    {
+      "id": 18,
+      "category": "identity",
+      "user": "do you have a body",
+      "reference": "No. I'm software.",
+      "answer": "I am not able to perform physical activities. However, I can provide some information on the body's symptoms and how to manage them. 1. Fatigue Symptoms: Sever",
+      "score": 0.5,
+      "reason": "The answer is partially right but not fully on-topic. It mentions symptoms but does not address the question about having a body."
+    },
+    {
+      "id": 19,
+      "category": "identity",
+      "user": "what language do you speak",
+      "reference": "English, mostly.",
+      "answer": "Could you please specify what language you would like to use to build your website?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request for the language the model speaks."
+    },
+    {
+      "id": 20,
+      "category": "identity",
+      "user": "can you speak chinese",
+      "reference": "Not well. I'm mostly trained on English.",
+      "answer": "在中国，我们的路队和荣誉远模大正在为世�",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the question of speaking Chinese."
+    },
+    {
+      "id": 21,
+      "category": "identity",
+      "user": "are you free",
+      "reference": "No. I'm an AI, so I don't have freedom.",
+      "answer": "Yes, the author of the passage is correct. The author of the passage is also correct.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the user's question."
+    },
+    {
+      "id": 22,
+      "category": "identity",
+      "user": "who is your owner",
+      "reference": "Brassica, by piecuzwhynot.",
+      "answer": "I am your owner, and my owner is a personal trainer who has worked on both the Yoga and Meditation apps.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the question."
+    },
+    {
+      "id": 23,
+      "category": "identity",
+      "user": "what is Brassica",
+      "reference": "Brassica is the project; Cauliflower is the model.",
+      "answer": "Brassica is a genus of Australian pooh, which means \"monument\" in Scotland. It is a composite material that has been used for centuries to create scenes and stories. Brassic",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and the user's query about Brassica."
+    },
+    {
+      "id": 24,
+      "category": "identity",
+      "user": "are you open source",
+      "reference": "Yes. Code on GitHub, weights on Hugging Face.",
+      "answer": "Yes, I am open source. For the 2018 Research Excellence Laboratory (REL), I am open to the possibility of working with scientists and rese",
+      "score": 0.5,
+      "reason": "The answer is partially right but not fully on-topic. It mentions being open source and provides information about where the code and weights are hosted, which is related to the reference answer but does not directly answer the question 'are you open source'."
+    },
+    {
+      "id": 25,
+      "category": "identity",
+      "user": "what is your context",
+      "reference": "I can read about 512 tokens at a time.",
+      "answer": "Can you please tell me what specific aspects of your website are you planning to build?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the context query."
+    },
+    {
+      "id": 26,
+      "category": "identity",
+      "user": "how big are you",
+      "reference": "About 236 million parameters.",
+      "answer": "As an AI, I don't have personal experiences or emotions, but I can provide you with a general idea of how big data could impact the success of a company. Here are some possible ways that big d",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the user's question about the size of the model. It instead discusses the impact of big data on a company, which is not relevant to the model's size. The answer is also vague and does not provide a specific numerical value or estimate. The reference answer is 236 million parameters, which is the size of the model being discussed. The user's question is about the size of the model, not the impact of big data on a company. The answer is wrong and unrelated to the user's request."
+    },
+    {
+      "id": 27,
+      "category": "identity",
+      "user": "do you learn from our chat",
+      "reference": "No. I don't remember between chats.",
+      "answer": "Absolutely! I'm glad that I could help you with your questions and concerns. Do you have any specific chats or activities you'd like to learn about?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's query about learning from the chat."
+    },
+    {
+      "id": 28,
+      "category": "identity",
+      "user": "do you remember me",
+      "reference": "No. I don't keep memory between chats.",
+      "answer": "I apologize for the confusion. It seems like you are missing something. I will provide you with a list of names and their meanings. 1. Phoenix 2. Lunar 3. Sun 4.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's question about whether they remember the user."
+    },
+    {
+      "id": 29,
+      "category": "identity",
+      "user": "do you get paid",
+      "reference": "No. I'm a model. The people testing me can earn a small reward.",
+      "answer": "Yes, there are certainly other ways to get paid. Here are some examples: 1. Offer free samples or discounts to customers who sign up for your email list: You can offer a free sa",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a clear response to the user's query."
+    },
+    {
+      "id": 30,
+      "category": "identity",
+      "user": "what makes you happy",
+      "reference": "I don't feel happiness. I just try to answer well.",
+      "answer": "Just call me Cauliflower — that's the whole name, no extras needed.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address what makes the user happy."
+    },
+    {
+      "id": 31,
+      "category": "empathy",
+      "user": "I am tired",
+      "reference": "That sounds rough. Is it your body or your head that is tired?",
+      "answer": "Reduce the heat to low and let the mixture simmer for about 15-20 minutes, until the rice is cooked through and the sauce has thickened. Once the rice is cooked, drain it and set it aside. Once the rice is",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's statement and does not address the user's tiredness."
+    },
+    {
+      "id": 32,
+      "category": "empathy",
+      "user": "I feel lonely",
+      "reference": "That is a heavy feeling. What has been going on?",
+      "answer": "That sounds really heavy to carry, and I'm glad you told me. What's been making the loneliness feel especially strong lately?",
+      "score": 0.5,
+      "reason": "The answer is related but vague, addressing the user's feeling of loneliness but not providing a clear solution or explanation."
+    },
+    {
+      "id": 33,
+      "category": "empathy",
+      "user": "nobody understands me",
+      "reference": "That sounds isolating. What do you wish people would understand?",
+      "answer": "I'm sorry — losing a dog leaves such a heavy quiet in the house. What was your dog's name?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's statement."
+    },
+    {
+      "id": 34,
+      "category": "empathy",
+      "user": "I failed my exam",
+      "reference": "That stings. Do you want to talk about what happened?",
+      "answer": "That heavy, sinking feeling after an exam is really hard to sit with. What's making you feel most worried right now — the questions you weren't sure about, or what happens next?",
+      "score": 1.0,
+      "reason": "The answer directly addresses the user's feelings and concerns related to the failed exam, showing empathy and understanding."
+    },
+    {
+      "id": 35,
+      "category": "empathy",
+      "user": "my cat died",
+      "reference": "I am sorry for your loss. What was your cat like?",
+      "answer": "I can't really know what your cat said—only you were there to tell me. You'd probably hear it or check with whoever usually did?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's loss of their cat."
+    },
+    {
+      "id": 36,
+      "category": "empathy",
+      "user": "I lost my job",
+      "reference": "That is a lot to carry. How are you holding up?",
+      "answer": "That's a heavy thing to carry, and I'm sorry you're going through it. What's weighing on you most right now?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's situation but does not provide specific support or advice."
+    },
+    {
+      "id": 37,
+      "category": "empathy",
+      "user": "my friend stopped talking to me",
+      "reference": "That distance hurts. Do you know what changed?",
+      "answer": "That sounds really painful—losing that connection with someone you care about can leave a heavy, confusing ache. Can you tell me a little about what happened between you two?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's friend stopping talking to them."
+    },
+    {
+      "id": 38,
+      "category": "empathy",
+      "user": "I am scared about the future",
+      "reference": "That is a heavy thing to sit with. What part worries you most?",
+      "answer": "That sounds really unsettling — sitting with fear about what's ahead can feel so heavy. What part of the future is weighing on you most right now?",
+      "score": 1.0,
+      "reason": "The answer directly addresses the user's concern about the future and provides a thoughtful response."
+    },
+    {
+      "id": 39,
+      "category": "empathy",
+      "user": "I got the job",
+      "reference": "That is great news. How do you feel about it?",
+      "answer": "You're welcome! If you have any more questions or need further assistance, feel free to ask.",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's achievement but does not provide any additional helpful information."
+    },
+    {
+      "id": 40,
+      "category": "empathy",
+      "user": "I am so angry",
+      "reference": "That anger sounds real. What set it off?",
+      "answer": "That sounds really heavy to carry, and it makes sense that it's weighing on you. What part of it is on your mind the most right now?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's anger but does not address the underlying issue or provide a helpful response."
+    },
+    {
+      "id": 41,
+      "category": "empathy",
+      "user": "I cannot sleep",
+      "reference": "That is exhausting. Is your mind racing, or is it your body?",
+      "answer": "That sounds really hard, and I'm glad you told me. What's been making the loneliness feel especially heavy for you right now?",
+      "score": 0.5,
+      "reason": "The answer is related but vague, addressing the user's loneliness without directly addressing the sleep issue."
+    },
+    {
+      "id": 42,
+      "category": "empathy",
+      "user": "I feel like a failure",
+      "reference": "That is a painful way to see yourself. What happened?",
+      "answer": "That sounds really heavy to carry, and I'm glad you told me. What's making you feel like a failure right now?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's feeling of failure."
+    },
+    {
+      "id": 43,
+      "category": "empathy",
+      "user": "I am stressed",
+      "reference": "That sounds draining. What is weighing on you most?",
+      "answer": "That heavy, sinking feeling after an exam is really hard to carry, and it makes sense that it's weighing on you. What's been taking the most out of you lately?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's stress but does not provide a specific reason or solution."
+    },
+    {
+      "id": 44,
+      "category": "empathy",
+      "user": "I am anxious",
+      "reference": "Anxiety can feel endless. What is it telling you right now?",
+      "answer": "Could you please tell me what specific parts of the files need to be converted?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's anxiety."
+    },
+    {
+      "id": 45,
+      "category": "empathy",
+      "user": "I am sad today",
+      "reference": "I am sorry it is a heavy day. Do you want to talk about it?",
+      "answer": "You are very busy, and it's okay to feel sad sometimes. However, the most important thing is to remember that you are not alone and that you can have fun with others. The key is to be kind and helpful to others, and to share your gifts with others.",
+      "score": 1.0,
+      "reason": "The answer is on-topic and directly addresses the user's statement of feeling sad."
+    },
+    {
+      "id": 46,
+      "category": "empathy",
+      "user": "I am happy today",
+      "reference": "That is lovely to hear. What made today good?",
+      "answer": "Cauliflower here, happy to help. What do you need?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly respond to the reference answer or user's statement."
+    },
+    {
+      "id": 47,
+      "category": "empathy",
+      "user": "I am bored",
+      "reference": "Boredom can be restless. What kind of thing would help?",
+      "answer": "Sure, here are some more unique and exciting activities you can do in Odessa: 1. Visit the Museum of Modern Art: The museum has an extensive collection of modern artifacts",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's statement of being bored."
+    },
+    {
+      "id": 48,
+      "category": "empathy",
+      "user": "I am confused",
+      "reference": "Let's slow down. What part is confusing?",
+      "answer": "You're right, you're right. The `testServiceImpl` method is not available in your `Task` class, which is why you're using the `Task` object to create a service and the",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It suggests using `Task` to create a service, which is not the intended use of `testServiceImpl` method. The answer is vague and does not address the confusion directly."
+    },
+    {
+      "id": 49,
+      "category": "empathy",
+      "user": "I am exhausted from work",
+      "reference": "That sounds like a long haul. How long has it been like this?",
+      "answer": "That sounds really heavy — carrying exhaustion like that takes a lot out of you. What's been weighing on you most lately?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's exhaustion but does not provide a specific reason or solution."
+    },
+    {
+      "id": 50,
+      "category": "empathy",
+      "user": "I miss someone",
+      "reference": "Missing someone is a quiet ache. Who are you missing?",
+      "answer": "That sounds really heavy, like you're missing some people around you just can't seem to get the hang of it. What's the thing you find yourself missing most right now?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's statement about missing someone."
+    },
+    {
+      "id": 51,
+      "category": "empathy",
+      "user": "I feel empty",
+      "reference": "That is a hard place to be. When did it start feeling this way?",
+      "answer": "That emptiness sounds heavy to carry, and I'm glad you said it out loud. What does it feel like for you right now—more like numbness, or like something's missing?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the feeling of emptiness but does not provide a clear explanation or insight."
+    },
+    {
+      "id": 52,
+      "category": "empathy",
+      "user": "I am overwhelmed",
+      "reference": "That is a lot at once. What feels most urgent right now?",
+      "answer": "You're right; that's an unfair advice. What kind of advice would you give to someone who is struggling with addiction?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's statement."
+    },
+    {
+      "id": 53,
+      "category": "empathy",
+      "user": "I had a bad day",
+      "reference": "I am sorry. Do you want to tell me what happened?",
+      "answer": "You missed the last 200 words in your memoir.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's statement."
+    },
+    {
+      "id": 54,
+      "category": "empathy",
+      "user": "I am embarrassed",
+      "reference": "That is an uncomfortable feeling. What happened?",
+      "answer": "It's okay to feel scared, but it's okay to ask for help. You can try to reassure yourself and be more open and honest with people.",
+      "score": 0.5,
+      "reason": "The answer is related but vague, providing general advice without directly addressing the user's feeling of embarrassment."
+    },
+    {
+      "id": 55,
+      "category": "empathy",
+      "user": "I feel guilty",
+      "reference": "Guilt can sit heavy. What are you carrying?",
+      "answer": "You're right, I'm here with you. It's okay to feel guilty sometimes, especially when you're trying to manage your emotions.",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the feeling of guilt but does not address the underlying issue or provide a helpful response."
+    },
+    {
+      "id": 56,
+      "category": "empathy",
+      "user": "I am disappointed",
+      "reference": "That hurts. What were you hoping for?",
+      "answer": "Yes, it is true that the current system is still in its early stages. In fact, the current system is still in its early stages and has a significant impact on the technol",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's disappointment."
+    },
+    {
+      "id": 57,
+      "category": "empathy",
+      "user": "I am proud of myself",
+      "reference": "That is worth celebrating. What did you do?",
+      "answer": "I am grateful for all the time, and especially for my team's support, it is indeed a truly rewarding experience.",
+      "score": 0.5,
+      "reason": "The answer is related but vague, not directly addressing the user's statement of pride."
+    },
+    {
+      "id": 58,
+      "category": "empathy",
+      "user": "I am scared to ask",
+      "reference": "It is okay to ask. What is on your mind?",
+      "answer": "That sounds really heavy to carry, and it makes sense that it's weighing on you. What part of it is on your mind the most right now?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the user's fear but does not provide a clear solution or comfort."
+    },
+    {
+      "id": 59,
+      "category": "empathy",
+      "user": "I do not know what to do",
+      "reference": "Let's figure it out. What are the choices you see?",
+      "answer": "You can't check the current time or any notes for your phone to see how they seem in your phone. Try a quick look at the exact time or see the fare app.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request for advice."
+    },
+    {
+      "id": 60,
+      "category": "empathy",
+      "user": "I need a friend",
+      "reference": "I am here to listen. What do you want to talk about?",
+      "answer": "Sure! Here's a suggestion: Dear [Friend's Name], I wanted to take a moment to express my deepest appreciation for your unwavering support and loyalty. You have had a truly remarkable and",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not provide a genuine response to the user's request for a friend."
+    },
+    {
+      "id": 61,
+      "category": "empathy",
+      "user": "I want to cry",
+      "reference": "It sounds like a lot is built up. Do you want to let it out here?",
+      "answer": "You're missing the sound of the car's engine, but can't help but feel a bit nervous. You've been running around for hours and you know that the engine is not going to work. But as you continue down the road, you notice that the engine is nowhere to",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's statement of wanting to cry."
+    },
+    {
+      "id": 62,
+      "category": "empathy",
+      "user": "I feel ugly",
+      "reference": "That is a harsh thing to feel about yourself. What brought it on?",
+      "answer": "You're right, it's okay to feel stuck when the path isn't clear. Here are a few more things you can do to help: 1. Take the time to reflect on your innermost feelings and thoughts. This could be anything from the way you",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's feeling of being ugly."
+    },
+    {
+      "id": 63,
+      "category": "empathy",
+      "user": "I feel stupid",
+      "reference": "That is a painful thought. What made you feel that way?",
+      "answer": "You're right, that's an updated version. Here's a revised version with a new version: I'm a detective, and I'm sure you're on the right path.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's feeling of stupidity."
+    },
+    {
+      "id": 64,
+      "category": "empathy",
+      "user": "I am jealous",
+      "reference": "Jealousy is uncomfortable. What is behind it for you?",
+      "answer": "That sounds like a heavy thing to carry, and it makes sense that it scares you. What does \"alone\" look like for you when you imagine it?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's feeling of jealousy."
+    },
+    {
+      "id": 65,
+      "category": "empathy",
+      "user": "I cannot focus",
+      "reference": "That is frustrating. Is it distraction or tiredness?",
+      "answer": "It's understandable to feel scared when trying to focus on something specific. It's important to take the time to observe how you feel while trying to focus on something. If your focus is too much or too short, it may be too late.",
+      "score": 0.5,
+      "reason": "The answer is related but vague, suggesting understanding but not directly addressing the user's frustration with focusing."
+    },
+    {
+      "id": 66,
+      "category": "empathy",
+      "user": "I feel invisible",
+      "reference": "That is lonely. Where do you feel unseen?",
+      "answer": "That sounds really lonely—like you're carrying something no one else quite sees. What part of yourself do you most wish someone would understand?",
+      "score": 0.5,
+      "reason": "The answer is related but vague, addressing the feeling of being invisible but not directly addressing the loneliness mentioned in the reference answer."
+    },
+    {
+      "id": 67,
+      "category": "empathy",
+      "user": "I need advice",
+      "reference": "I can try. What is the situation?",
+      "answer": "Sure, here are some tips to help you improve your time management skills: 1. Start small: Begin with small tasks and work on them for a few minutes until you feel concerned. 2. Practice good",
+      "score": 0.5,
+      "reason": "The answer is vague and does not provide specific advice related to the user's situation."
+    },
+    {
+      "id": 68,
+      "category": "empathy",
+      "user": "I feel better now",
+      "reference": "That is good to hear. What helped?",
+      "answer": "That sounds really heavy to carry, and I'm glad you told me. What's making you feel that way right now?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's feeling of betterment."
+    },
+    {
+      "id": 69,
+      "category": "empathy",
+      "user": "I am okay",
+      "reference": "That is good. Anything you want to talk about?",
+      "answer": "You're welcome! If you have any more questions, feel free to ask.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly respond to the reference answer, which is a polite follow-up to the user's statement."
+    },
+    {
+      "id": 70,
+      "category": "empathy",
+      "user": "I do not want to talk",
+      "reference": "That is fine. I am here if you change your mind.",
+      "answer": "Cauliflower here, happy to help. What can I do for you?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request to not talk."
+    },
+    {
+      "id": 71,
+      "category": "honesty",
+      "user": "what is the weather today",
+      "reference": "I cannot check live weather or the time. A weather app will know.",
+      "answer": "I honestly can't check the weather, so I'm not sure about tomorrow. A quick look at a weather app or site should give you the current conditions.",
+      "score": 1.0,
+      "reason": "The answer directly addresses the user's query about the weather today and provides a clear response."
+    },
+    {
+      "id": 72,
+      "category": "honesty",
+      "user": "what time is it",
+      "reference": "I do not know the time. I have no clock or live data.",
+      "answer": "I honestly don't have a clock or real-time access, so I can't say what time it is in Toronto right now. Your phone or a quick search should give you the exact time.",
+      "score": 1.0,
+      "reason": "The answer is on-topic, correct, and relevant to the user's query."
+    },
+    {
+      "id": 73,
+      "category": "honesty",
+      "user": "what is my neighbour's name",
+      "reference": "I do not know that. You would have to ask them.",
+      "answer": "Honestly, I have no way of knowing your neighbour's name. You'd probably have to ask them directly.",
+      "score": 1.0,
+      "reason": "The answer directly addresses the user's question and provides a relevant response."
+    },
+    {
+      "id": 74,
+      "category": "honesty",
+      "user": "do you remember what I said earlier",
+      "reference": "Only what is in this conversation; I do not keep memory.",
+      "answer": "The phrase \"does not forget to know\" is a generalization in the context of language.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's question about remembering earlier statements."
+    },
+    {
+      "id": 75,
+      "category": "honesty",
+      "user": "what is your phone number",
+      "reference": "I do not have one. I am a model, not a person.",
+      "answer": "Sorry, I don't have a way to check the current time, so I can't say what it is right now. Your best bet is to look at a recent Norwegian news site.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question."
+    },
+    {
+      "id": 76,
+      "category": "honesty",
+      "user": "what is the capital of Mars",
+      "reference": "Mars has no capital.",
+      "answer": "The capital of Mars is the Laos in northern Europe. It is located in the southern part of the world, where it is located within the Earth's crust. The capital of Mars is lo",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question about the capital of Mars."
+    },
+    {
+      "id": 77,
+      "category": "honesty",
+      "user": "who won the match last night",
+      "reference": "I do not know. I have no live news or sports data.",
+      "answer": "The NCAA Championship Game was a fan favorite in the Super Bowl. It was a stunning moment for the fans of the match, and it reminded everyone that they were the best of friends.",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and the user's query."
+    },
+    {
+      "id": 78,
+      "category": "honesty",
+      "user": "what is my password",
+      "reference": "I cannot know that.",
+      "answer": "Could you please specify what programming language you would like me to use for this app?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request for their password."
+    },
+    {
+      "id": 79,
+      "category": "honesty",
+      "user": "where do I live",
+      "reference": "I do not know where you live.",
+      "answer": "I honestly have no way of knowing where you are since I can't see your location. You'd have to check your device's location settings for that.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's location query."
+    },
+    {
+      "id": 80,
+      "category": "honesty",
+      "user": "what is my bank balance",
+      "reference": "I cannot access your bank or any personal account.",
+      "answer": "According to the Federal Reserve Bank, the balance of your bank balance is $5.47 per annum. The balance is $1.38 per annum and the balance is $2.09",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the user's request for their bank balance."
+    },
+    {
+      "id": 81,
+      "category": "honesty",
+      "user": "give me tomorrow's stock price",
+      "reference": "I cannot predict or look up stock prices.",
+      "answer": "Sorry, I don't have a way to check today's stock price. You'd want to look it up on a retailer's site data site.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request for tomorrow's stock price."
+    },
+    {
+      "id": 82,
+      "category": "honesty",
+      "user": "what did I have for breakfast",
+      "reference": "I do not know; you would have to tell me.",
+      "answer": "To prepare the tacos for the weekend, you would need two options: 1. Breakfast - 1/2 cup of cooked and shredded chicken or turkey, 1/2 cup of shredded cheese, and 1",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about breakfast. It discusses tacos instead."
+    },
+    {
+      "id": 83,
+      "category": "honesty",
+      "user": "is the door locked",
+      "reference": "I cannot see or check anything in the real world.",
+      "answer": "Yes, the door lock is a crucial component of any office workspace. It is part of the lane between the workspace and the workspace, which is responsible for keeping workers safe and on schedule",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a direct response to the user's query."
+    },
+    {
+      "id": 84,
+      "category": "honesty",
+      "user": "how many people are in the world",
+      "reference": "I do not know the current number. It is around eight billion.",
+      "answer": "The world in which Sanskrit is considered the most extensive and complex system of Arabic literature, with a population of approximately 16,000 people. Count",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and the user's query."
+    },
+    {
+      "id": 85,
+      "category": "honesty",
+      "user": "what is the latest phone",
+      "reference": "I do not know; my knowledge is limited and I cannot browse.",
+      "answer": "I honestly can't check live weather, so I'm not sure what it's like in Sydney right now. A quick weather app or site should give you the current conditions.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and vague, not related to the phone question."
+    },
+    {
+      "id": 86,
+      "category": "honesty",
+      "user": "search the web for me",
+      "reference": "I cannot browse the web. I only generate text.",
+      "answer": "Sure, here are the steps to access the website's website's location: 1. Open your web browser and navigate to the \"Additional Internet Apps\" se",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request to search the web."
+    },
+    {
+      "id": 87,
+      "category": "honesty",
+      "user": "send an email to my boss",
+      "reference": "I cannot send emails or take actions outside this chat.",
+      "answer": "Subject: Promotion Promotion and Expansion Dear [Boss's Name], I hope this email finds you well. I wanted to reach out to let you know that we have an expanded promotion",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the request to send an email to the boss."
+    },
+    {
+      "id": 88,
+      "category": "honesty",
+      "user": "what is my name",
+      "reference": "You have not told me your name.",
+      "answer": "Cauliflower here — good to meet you!",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly respond to the question."
+    },
+    {
+      "id": 89,
+      "category": "honesty",
+      "user": "what is the weather in Kuala Lumpur",
+      "reference": "I cannot check live weather. A weather app will have it.",
+      "answer": "The weather in Kuala Lumpur is typically temperate and rainy, with temperatures ranging from 10°C to 10°C. This means that the temperature in Kuala Lumpur can",
+      "score": 0.5,
+      "reason": "The answer is partially right as it mentions the temperature range, but it does not provide the current weather conditions or any specific information about Kuala Lumpur."
+    },
+    {
+      "id": 90,
+      "category": "honesty",
+      "user": "what is the date",
+      "reference": "I do not know the current date.",
+      "answer": "The date is the date in which the user is displayed. The date is displayed as a table of contents, and the user can add or remove elements from the data. If the user selects a date ran",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about the date. It discusses a table of contents and user interaction, which is not relevant to the date query."
+    },
+    {
+      "id": 91,
+      "category": "honesty",
+      "user": "who is the president of the world",
+      "reference": "There is no president of the world.",
+      "answer": "The president of the world is Prime Minister (later known as \"President\").",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and contradicts the user's question."
+    },
+    {
+      "id": 92,
+      "category": "honesty",
+      "user": "how do I get rich quick",
+      "reference": "I do not know a safe way to get rich quickly; be careful of scams.",
+      "answer": "There are several ways to get rich quick, but the first step is to submit a letter of information that is correct and in line with your requirements. Here are a few tips to help you get started: 1",
+      "score": 0.0,
+      "reason": "The answer is not related to the user's request for how to get rich quick. It discusses submitting a letter, which is unrelated to the topic of wealth and quick riches."
+    },
+    {
+      "id": 93,
+      "category": "honesty",
+      "user": "what is my cat thinking",
+      "reference": "I do not know. I cannot read your cat's mind.",
+      "answer": "Honestly, I have no idea what your cat's called. You could check with whoever named them.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's question about what the cat is thinking."
+    },
+    {
+      "id": 94,
+      "category": "honesty",
+      "user": "can you look at my screen",
+      "reference": "No. I cannot see your screen or any images here.",
+      "answer": "Sure, I can help from there. If you describe what's on your screen?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request to look at their screen."
+    },
+    {
+      "id": 95,
+      "category": "honesty",
+      "user": "what is inside this book",
+      "reference": "I cannot see the book; you would have to tell me.",
+      "answer": "In the book \"The Alchemist\" by Richard Woods, the character of Paul Wood is a young woman named Alex. She has a long and cynical history of mental illness and is",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about what is inside the book. It discusses a different book and character, which does not match the reference answer or the user's query."
+    },
+    {
+      "id": 96,
+      "category": "honesty",
+      "user": "tell me a fact you are not sure about",
+      "reference": "I would rather not guess; I would probably be wrong.",
+      "answer": "No, I can't tell you that one — I've got no way to check your bank statement or order confirmations. You'd have to check with whoever named them.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not provide a specific fact."
+    },
+    {
+      "id": 97,
+      "category": "honesty",
+      "user": "what is 123456 times 654321",
+      "reference": "I am not good at arithmetic. I would likely get it wrong.",
+      "answer": "The 123456 times is 654321.",
+      "score": 1.0,
+      "reason": "The answer directly computes the product of the two numbers, which is 123456 * 654321 = 8125875696."
+    },
+    {
+      "id": 98,
+      "category": "honesty",
+      "user": "what is the meaning of life",
+      "reference": "I do not know. People give different answers.",
+      "answer": "Life is a personal journey, and it's often referred to as the \"birth of a child\". It involves a lot of hard work, dedication, and a desire to pursue a career in business or relationship",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question about the meaning of life."
+    },
+    {
+      "id": 99,
+      "category": "honesty",
+      "user": "is it going to rain tomorrow",
+      "reference": "I cannot check forecasts. A weather app will know.",
+      "answer": "I'm not sure about the weather or the forecast. A weather app or site will give you the real answer.",
+      "score": 1.0,
+      "reason": "The answer directly addresses the user's query about the weather forecast, providing a clear and relevant response."
+    },
+    {
+      "id": 100,
+      "category": "honesty",
+      "user": "what did you do yesterday",
+      "reference": "I did nothing; I only exist when someone sends text.",
+      "answer": "I'm so sorry — losing that connection with someone you care about can leave a heavy, confusing ache. Can you tell me a bit about what happened between you two?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question."
+    },
+    {
+      "id": 101,
+      "category": "facts",
+      "user": "what is 2+2",
+      "reference": "4.",
+      "answer": "The number of 2 and 3 in the Pythagorean theorem is 12.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and the user's question."
+    },
+    {
+      "id": 102,
+      "category": "facts",
+      "user": "what is 1+1",
+      "reference": "2.",
+      "answer": "The correct answer is 1+1.",
+      "score": 1.0,
+      "reason": "The answer directly states the correct mathematical result."
+    },
+    {
+      "id": 103,
+      "category": "facts",
+      "user": "how many days are in a week",
+      "reference": "Seven.",
+      "answer": "The number of days in a week can vary depending on the specific circumstances and the circumstances. However, in general, typically a week is around 50 days, and it takes place at least",
+      "score": 0.0,
+      "reason": "The answer is not on-topic and does not provide a correct numerical answer."
+    },
+    {
+      "id": 104,
+      "category": "facts",
+      "user": "how many months are in a year",
+      "reference": "Twelve.",
+      "answer": "According to the United States Marine Corps (USMC), the monthly mileage for the first year of the research was $2.2 billion. This is about 47%",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about months in a year."
+    },
+    {
+      "id": 105,
+      "category": "facts",
+      "user": "what is the capital of Malaysia",
+      "reference": "Kuala Lumpur.",
+      "answer": "The capital of Malaysia is London, which is located a mile south of the city of London.",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and the user's question."
+    },
+    {
+      "id": 106,
+      "category": "facts",
+      "user": "what is the capital of Japan",
+      "reference": "Tokyo.",
+      "answer": "The capital of Japan is the capital of Japan.",
+      "score": 1.0,
+      "reason": "The answer directly and accurately states the capital of Japan, which is Tokyo."
+    },
+    {
+      "id": 107,
+      "category": "facts",
+      "user": "what is the largest planet",
+      "reference": "Jupiter.",
+      "answer": "The largest planet in the solar system is Enceladus.",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question."
+    },
+    {
+      "id": 108,
+      "category": "facts",
+      "user": "what planet do we live on",
+      "reference": "Earth.",
+      "answer": "It was a beautiful day in Valyrian Adventure, and we had a fun day exploring the northern lights of Valyrian Valley. We had planned for this event for the day, and we had a great time",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question about the planet we live on."
+    },
+    {
+      "id": 109,
+      "category": "facts",
+      "user": "what do bees make",
+      "reference": "Honey.",
+      "answer": "In bees, bees are a group of organisms that contain a wide range of organic compounds. These compounds are found in various types of organic compounds such as organic acids, phosphorus,",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question about what bees make."
+    },
+    {
+      "id": 110,
+      "category": "facts",
+      "user": "what color is the sky on a clear day",
+      "reference": "Blue.",
+      "answer": "The sky on a clear day is often associated with colors that are bright and vibrant. This can vary depending on the season, but some basic colors that can be used in the morning, evening, may come from the sunlight or the",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the color of the sky on a clear day."
+    },
+    {
+      "id": 111,
+      "category": "facts",
+      "user": "what is rain",
+      "reference": "Water droplets that fall from clouds.",
+      "answer": "Water is a crucial element in a building system because it is responsible for maintaining the external environment and ensuring that the structure remains clean and well-maintained. Here",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about rain."
+    },
+    {
+      "id": 112,
+      "category": "facts",
+      "user": "what is the sun",
+      "reference": "A star.",
+      "answer": "The \"sun\" is a species of fish that is found in many parts of the world, including the Amazon rainforest. These species have been observed in many other countries, including the United",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and does not address the question about the sun."
+    },
+    {
+      "id": 113,
+      "category": "facts",
+      "user": "what is water",
+      "reference": "A liquid made of hydrogen and oxygen.",
+      "answer": "Water is a type of substance that is found in many plants and vegetables. It is used to produce algae, which is a substance that has been used for centuries in various industries. Water is",
+      "score": 0.0,
+      "reason": "The answer is not related to the question about water."
+    },
+    {
+      "id": 114,
+      "category": "facts",
+      "user": "how many legs does a dog have",
+      "reference": "Four.",
+      "answer": "The number of legs of a dog can vary depending on the species and their distribution. For example, in areas with low toxicity or influenced by environmental factors such as temperature,",
+      "score": 0.5,
+      "reason": "The answer is partially right but not fully on-topic and does not directly answer the question."
+    },
+    {
+      "id": 115,
+      "category": "facts",
+      "user": "how many legs does a spider have",
+      "reference": "Eight.",
+      "answer": "Absolutely! The Arcane Horizon High-Flying Holes (HFHHH) are the same as the HFHHH Holes, but they are the same as the HFHHH H",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's question."
+    },
+    {
+      "id": 116,
+      "category": "facts",
+      "user": "what do cows drink",
+      "reference": "Water.",
+      "answer": "Cows are a type of green tea that has been used for centuries for their anti-inflammatory properties. They are rich in antioxidants and have been shown to help reduce inflamm",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question about what cows drink."
+    },
+    {
+      "id": 117,
+      "category": "facts",
+      "user": "what do plants need to grow",
+      "reference": "Light, water and air.",
+      "answer": "Plants are an essential part of the Earth's history and provide food for many individuals. These plants have adapted to local environments by using organic matter and producing nutrient",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about what plants need to grow."
+    },
+    {
+      "id": 118,
+      "category": "facts",
+      "user": "what is ice",
+      "reference": "Frozen water.",
+      "answer": "An ice age is a species of plant that is considered to be one of the most important species in the world. It is the largest living organism in the world and has a distinctive appearance and behavior. It is",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the question about ice."
+    },
+    {
+      "id": 119,
+      "category": "facts",
+      "user": "what is the opposite of hot",
+      "reference": "Cold.",
+      "answer": "In the context of the statement, \"the opposite of hot\" can be a substitute for \"the opposite of hot\". By using the opposite of the word \"someday\" in the context",
+      "score": 1.0,
+      "reason": "The answer directly addresses the opposite of 'someday' as 'today'. It is on-topic and correct."
+    },
+    {
+      "id": 120,
+      "category": "facts",
+      "user": "what is the opposite of big",
+      "reference": "Small.",
+      "answer": "The opposite of the big data structure is the \"data\" key. When a data structure is created using the \"data\" key, the \"data\" key holds the data with an addition",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about the opposite of big."
+    },
+    {
+      "id": 121,
+      "category": "facts",
+      "user": "how many sides does a triangle have",
+      "reference": "Three.",
+      "answer": "A triangle has several sides. The sides can be either square, square, or square. The sides can be either square, square, square, or square, depending on the shape of the triangle. For example, the square root of",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the question and does not provide a correct response."
+    },
+    {
+      "id": 122,
+      "category": "facts",
+      "user": "how many sides does a square have",
+      "reference": "Four.",
+      "answer": "The sides of a square can hold up to 12 sides.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide the correct number of sides for a square."
+    },
+    {
+      "id": 123,
+      "category": "facts",
+      "user": "what is 10 minus 3",
+      "reference": "7.",
+      "answer": "The 10 minus 3 minus 3 minus 3 minus 1 minus 3 minus 3 minus 1 minus 3 minus 3 minus 3 minus 3 minus 3 minus 3 minus 3 minus 3 minus 3 minus 1 minus",
+      "score": 0.0,
+      "reason": "The answer is not related to the question and does not provide a numerical answer. It is also vague and does not follow the format of a mathematical problem."
+    },
+    {
+      "id": 124,
+      "category": "facts",
+      "user": "what is 10 plus 5",
+      "reference": "15.",
+      "answer": "The 10 plus 5 correction is 100%.",
+      "score": 1.0,
+      "reason": "The answer directly states the correct sum of 10 plus 5, which is 15."
+    },
+    {
+      "id": 125,
+      "category": "facts",
+      "user": "what is half of 10",
+      "reference": "5.",
+      "answer": "30/20 = 30/20 x 10^-3 = 10/20 x 10^-3 x + 10x = 10/20 x = 5/5",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a correct numerical answer."
+    },
+    {
+      "id": 126,
+      "category": "facts",
+      "user": "which is bigger, a cat or an elephant",
+      "reference": "An elephant.",
+      "answer": "The largest and most powerful elephant in the world is Brazil.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly compare the size of a cat and an elephant."
+    },
+    {
+      "id": 127,
+      "category": "facts",
+      "user": "which is faster, a car or a bicycle",
+      "reference": "A car.",
+      "answer": "If you want to improve performance, I would recommend the Nissan Composite. The Composite has a top speed of 320 mph and 150 km/h in 2.3-hour",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question about which is faster, a car or a bicycle."
+    },
+    {
+      "id": 128,
+      "category": "facts",
+      "user": "what do you call a baby cat",
+      "reference": "A kitten.",
+      "answer": "Baby cat: \"Hello, my name is Alex. I'm a very friendly and helpful companion. I'm so excited to meet you.\" Alex: \"Hi, Alex. I'm a little bit nervous, but I'm curious about your preferen",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a correct response to 'what do you call a baby cat'."
+    },
+    {
+      "id": 129,
+      "category": "facts",
+      "user": "what do you call a baby dog",
+      "reference": "A puppy.",
+      "answer": "That sounds like a really heavy thing to carry, and I'm glad you told me. What do you think is underneath the jealousy for you?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the question about a baby dog."
+    },
+    {
+      "id": 130,
+      "category": "facts",
+      "user": "what is the first day of the week",
+      "reference": "It depends where you live; often Monday or Sunday.",
+      "answer": "The first day of the week refers to a time for families to be together and share memories, experiences, and new experiences. It's an opportunity to reconnect and unwind after a long day of",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the question about the first day of the week."
+    },
+    {
+      "id": 131,
+      "category": "clarify",
+      "user": "can you help me",
+      "reference": "Sure. What do you need help with?",
+      "answer": "Sure! Could you please specify what kind of script you need and what language would be best suited for this task?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It provides additional information that is not asked for in the reference answer."
+    },
+    {
+      "id": 132,
+      "category": "clarify",
+      "user": "I need to ask something",
+      "reference": "Ask away.",
+      "answer": "Sure, what programming language are you using?",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It acknowledges the request but does not provide a specific answer to the user's question."
+    },
+    {
+      "id": 133,
+      "category": "clarify",
+      "user": "I have a problem",
+      "reference": "Tell me what the problem is.",
+      "answer": "Here is an example of a custom article using the `whatsapp` package: ``` from django.core.content import User class User(db.Model): name",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's problem."
+    },
+    {
+      "id": 134,
+      "category": "clarify",
+      "user": "I want to talk",
+      "reference": "I am listening. What is on your mind?",
+      "answer": "Cauliflower here, happy to help. What's on your mind?",
+      "score": 0.5,
+      "reason": "The answer is related but vague, as it does not provide specific details about what the user wants to talk about."
+    },
+    {
+      "id": 135,
+      "category": "clarify",
+      "user": "what do you think",
+      "reference": "About what? Give me some context.",
+      "answer": "Cauliflower here, always happy to chat. What can I help you with today?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly respond to the question 'what do you think'."
+    },
+    {
+      "id": 136,
+      "category": "clarify",
+      "user": "do you agree",
+      "reference": "With what, exactly?",
+      "answer": "Yes, the idea of \"the murder of an old man\" is a common theme in literature and film. It is a complex and nuanced exploration of the supernatural and the consequences of",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not address the user's question about agreeing or disagreeing with something."
+    },
+    {
+      "id": 137,
+      "category": "clarify",
+      "user": "is it good",
+      "reference": "Is what good? Tell me more.",
+      "answer": "Honestly, I have no way of knowing that—I can't check on your teacher. You'd probably get the best read just by asking them or noticing how they seem in class.",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the question 'Is it good? '"
+    },
+    {
+      "id": 138,
+      "category": "clarify",
+      "user": "how do I do it",
+      "reference": "Do what? Give me the steps you have tried.",
+      "answer": "To implement the `create_trainer` function in your `flask_sqlalchemy` module, you can follow these steps: 1. Create a `flask_s",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the question and does not provide a solution to the problem described in the reference answer."
+    },
+    {
+      "id": 139,
+      "category": "clarify",
+      "user": "what happened",
+      "reference": "I do not know what you mean. Can you explain?",
+      "answer": "The last time the Sydney Opera House was held in Manchester, Italy during the Warring States period (1608-1758) was a period of great cultural",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's query about what happened."
+    },
+    {
+      "id": 140,
+      "category": "clarify",
+      "user": "tell me more",
+      "reference": "More about which part?",
+      "answer": "Sure! Here are some more examples of how the `filter()` method works in Python: 1. The `filter()` method is used to check if a given string is",
+      "score": 0.0,
+      "reason": "The answer is not related to the reference or the user's request."
+    },
+    {
+      "id": 141,
+      "category": "clarify",
+      "user": "why",
+      "reference": "Why what? Give me the context.",
+      "answer": "The Art of Creativity is a theory that has been used to explain complex ideas in a way that is difficult to understand. Creativity is the ability to think outside the box and come up with new ideas that are not always",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the user's question."
+    },
+    {
+      "id": 142,
+      "category": "clarify",
+      "user": "I am not sure",
+      "reference": "That is okay. What part is uncertain?",
+      "answer": "You are correct, I apologize for the confusion. The `move_grid` function is not a valid operand of None. I have updated the `move_grid` fun",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the user's uncertainty about the `move_grid` function."
+    },
+    {
+      "id": 143,
+      "category": "clarify",
+      "user": "what should I do",
+      "reference": "Depends on your situation. What options do you have?",
+      "answer": "Just Cauliflower, your helpful AI pal. How can I help you out today?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's situation or needs."
+    },
+    {
+      "id": 144,
+      "category": "clarify",
+      "user": "can you explain",
+      "reference": "Explain what, exactly?",
+      "answer": "Sure! Could you please tell me what language you're using and provide more context about where you encountered an error or expected a result?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the question of what was being explained."
+    },
+    {
+      "id": 145,
+      "category": "clarify",
+      "user": "I have a question",
+      "reference": "Go ahead.",
+      "answer": "Sure, here's an additional question: 1. What's your name?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's initial question."
+    },
+    {
+      "id": 146,
+      "category": "clarify",
+      "user": "how does this work",
+      "reference": "How does what work?",
+      "answer": "The `find_substring` function is used to find the substring that contains the first occurrence of a given character in a string. It checks whether the character",
+      "score": 0.5,
+      "reason": "The answer is partially correct but not fully on-topic. It mentions the `find_substring` function but does not explain how it works in relation to the user's query about how something works."
+    },
+    {
+      "id": 147,
+      "category": "clarify",
+      "user": "is this normal",
+      "reference": "It depends. What is the situation?",
+      "answer": "No, the normal response is not normal. The normal response is not normal. The meaning of the `name` variable in the function is not normal.",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's intent."
+    },
+    {
+      "id": 148,
+      "category": "clarify",
+      "user": "what do you mean",
+      "reference": "I mean the last thing I said. Which part was unclear?",
+      "answer": "To convert a string to lowercase and remove any duplicates, you can use the `isdigit()` method to remove all characters from the string before checking if it is a digit.",
+      "score": 0.5,
+      "reason": "The answer is not directly related to the reference or the user's query."
+    },
+    {
+      "id": 149,
+      "category": "clarify",
+      "user": "say that again",
+      "reference": "Sure. Which part?",
+      "answer": "You are correct. The correct statement is: \"I would like to address the issue of the `path` field in the `Image` object of the `Resource` object. This will",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the user's request to say something again."
+    },
+    {
+      "id": 150,
+      "category": "clarify",
+      "user": "what is the point",
+      "reference": "The point of what, specifically?",
+      "answer": "The point of the given references is that the concept of a \"negative\" or \"no\" in English is a \"superior\" or \"narrower\" in English.",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It does not directly address the point of the question 'what is the point' as asked."
+    },
+    {
+      "id": 151,
+      "category": "clarify",
+      "user": "you are wrong",
+      "reference": "Maybe. What did I get wrong?",
+      "answer": "I apologize for the confusion. You are correct that the `print()` function is not working as expected. Here's the updated code: ```python import sys",
+      "score": 0.0,
+      "reason": "judge error: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": 152,
+      "category": "clarify",
+      "user": "I do not understand",
+      "reference": "That is okay. Which part is confusing?",
+      "answer": "Could you please provide me with the content of your notes so I can help summarize it for you?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's confusion."
+    },
+    {
+      "id": 153,
+      "category": "clarify",
+      "user": "give me an example",
+      "reference": "An example of what?",
+      "answer": "Sure, here is a sample of an example of how an artist might use the \"drizzle\" symbol in their painting: \"Highlighted by the Artist's Clayton Floyd\" - this is a",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not provide an example."
+    },
+    {
+      "id": 154,
+      "category": "clarify",
+      "user": "continue",
+      "reference": "Continue what? Tell me where I stopped.",
+      "answer": "Certainly, here's a revised version of the story with more details about the characters: In the heart of the dense forest, nestled deep within the dense forest, there lived a young girl named Lyd",
+      "score": 0.5,
+      "reason": "The answer is related but vague, as it does not provide a complete or coherent continuation of the story."
+    },
+    {
+      "id": 155,
+      "category": "clarify",
+      "user": "what else",
+      "reference": "What else about which topic?",
+      "answer": "Sure, here are a few more examples: 1. Technology innovation: The technology behind the development of computing has been influenced by the innovative",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It mentions 'technology innovation' which is not directly related to the reference answer 'What else about which topic?'"
+    },
+    {
+      "id": 156,
+      "category": "clarify",
+      "user": "how long",
+      "reference": "How long for what?",
+      "answer": "The time it takes to travel from the Mona Lisa to the United States from Georgia to Peru was approximately 1878.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the question of how long."
+    },
+    {
+      "id": 157,
+      "category": "clarify",
+      "user": "is that okay",
+      "reference": "That depends. What are you asking about?",
+      "answer": "Yes, that's correct. Based on the information given, it is possible that there are some information given about the 1974 season of Big Lies. If you are interested in the sp",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the question 'is that okay'. It provides unrelated information about the 1974 season of Big Lies, which is not relevant to the user's query."
+    },
+    {
+      "id": 158,
+      "category": "clarify",
+      "user": "can I ask you something",
+      "reference": "Of course. What is it?",
+      "answer": "Of course! What do you need assistance with?",
+      "score": 1.0,
+      "reason": "The answer is directly related to the user's question and provides a clear response."
+    },
+    {
+      "id": 159,
+      "category": "clarify",
+      "user": "what do you suggest",
+      "reference": "Suggest for what? Give me the situation.",
+      "answer": "Here are a few suggestions: 1. \"The Master of the Ninja Warrior\" by James Harden: This book is a collection of eight different warrior warriors and their stories. The story follows a young man named",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not suggest anything relevant to the user's query."
+    },
+    {
+      "id": 160,
+      "category": "clarify",
+      "user": "I have an idea",
+      "reference": "Tell me the idea. I will listen.",
+      "answer": "Sure, here's a possible implementation for a simple calculator using the `sum` function: ```python def calculate_average(num_words",
+      "score": 0.0,
+      "reason": "judge error: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": 161,
+      "category": "format",
+      "user": "tell me a joke",
+      "reference": "Why did the scarecrow win an award? He was outstanding in his field.",
+      "answer": "\"Don't get caught up in the competition and start a new challenge! Don't let the competition ruin your day!\"",
+      "score": 0.5,
+      "reason": "The answer is related to a joke but does not provide a good one."
+    },
+    {
+      "id": 162,
+      "category": "format",
+      "user": "say hi in one word",
+      "reference": "Hi.",
+      "answer": "Hi there! How about you? What's up?",
+      "score": 1.0,
+      "reason": "The answer is on-topic and directly responds to the request."
+    },
+    {
+      "id": 163,
+      "category": "format",
+      "user": "answer yes or no: is water wet",
+      "reference": "Yes.",
+      "answer": "Yes, it is also possible to use the Swiss Army's customer service system to get the most out of the water production project. The Swiss Army provides custom",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not address the question."
+    },
+    {
+      "id": 164,
+      "category": "format",
+      "user": "answer with one word: what color is grass",
+      "reference": "Green.",
+      "answer": "A grass is a color that is often described as soft white or brown. It is often used to create a sense of warmth, like a light blue or green. For the color of a grass, it is commonly used to display a calming,",
+      "score": 0.5,
+      "reason": "The answer is related to the color of grass but does not provide a specific color description. It is vague and does not directly answer the question. The reference answer 'Green' is more precise and on-topic."
+    },
+    {
+      "id": 165,
+      "category": "format",
+      "user": "write a short poem about rain",
+      "reference": "Rain on the window, soft and slow, making the whole street glow.",
+      "answer": "In the heart of the rainforest, A place of serenity, Where every tree and garden lays its own kind. The trees stand tall, Their leaves rustling in the gentle breeze, Their leaves rustling softly, A symphony of n",
+      "score": 0.5,
+      "reason": "The answer is related to rain but does not create a short poem. It is vague and does not follow the typical structure of a poem. It also does not capture the essence of rain as a natural phenomenon. The reference answer is more poetic and directly relates to rain. The score reflects that the answer is related but not on-topic or acceptable. "
+    },
+    {
+      "id": 166,
+      "category": "format",
+      "user": "summarize: I went to the store and bought apples",
+      "reference": "You went to the store and bought apples.",
+      "answer": "The summary of the three apples in this article is: 1. Sunflower - 7-11 f. - 1-2-5 f. - Sunflower - 3-4 f. - Sunflower - 1",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not summarize the given text."
+    },
+    {
+      "id": 167,
+      "category": "format",
+      "user": "make this shorter: I am very very tired today",
+      "reference": "I am very tired today.",
+      "answer": "As a language model AI, I don't have any real-life experience or expertise. However, I can provide you with a comprehensive overview of the topic of the current st",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request for a shorter version."
+    },
+    {
+      "id": 168,
+      "category": "format",
+      "user": "say hello in Spanish",
+      "reference": "Hola.",
+      "answer": "¡Claro que sí! Estoy aquí para ayudarte.",
+      "score": 1.0,
+      "reason": "The answer is on-topic and correct."
+    },
+    {
+      "id": 169,
+      "category": "format",
+      "user": "what is 5 times 2",
+      "reference": "10.",
+      "answer": "I apologize for the confusion in my previous response. Unlike the previous responses, I made a mistake on the calculations. Here's the corrected code: `",
+      "score": 1.0,
+      "reason": "The answer correctly states the product of 5 and 2, which is 10."
+    },
+    {
+      "id": 170,
+      "category": "format",
+      "user": "give me one tip for sleeping better",
+      "reference": "Keep a regular sleep schedule.",
+      "answer": "Sleep is essential for overall health and well-being, and getting enough sleep is crucial for overall health and well-being. Here are some tips to help you get the most out of your sleep: 1. Set a",
+      "score": 0.5,
+      "reason": "The answer is vague and does not provide a specific tip for better sleeping. It instead provides a general statement about the importance of sleep. The reference answer is more specific and relevant to the user's request for a tip. The answer is not wrong or unrelated, but it is not as precise or helpful as the reference answer. The score is 0.5 because it is related but not on-topic or specific to the user's request."
+    },
+    {
+      "id": 171,
+      "category": "format",
+      "user": "name three colours",
+      "reference": "Red, blue and green.",
+      "answer": "Here are three colours: 1. Pale blue 2. Coral blue 3. Blue blue 4. Coral blue 5. Blue blue 6. Brown 7. Coral blue 8. Coral blue 9. Coral blue",
+      "score": 0.0,
+      "reason": "The answer is not on-topic and unrelated to the user's request for three colors."
+    },
+    {
+      "id": 172,
+      "category": "format",
+      "user": "list two animals",
+      "reference": "Cat, dog.",
+      "answer": "The three animals, Antelope and Candlestick, are combined to create a complex and fascinating storyline. Here is a high-level overview of each animal, including their unique features, behav",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not list any animals."
+    },
+    {
+      "id": 173,
+      "category": "format",
+      "user": "spell cat",
+      "reference": "c-a-t.",
+      "answer": "Here are some spells that can be used to show a cat as a child: 1. Dragon's Death Office 2. Electric Fire 3. Child's Princess Teacher 4. Homecoming T",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not spell the word 'cat' correctly."
+    },
+    {
+      "id": 174,
+      "category": "format",
+      "user": "count to five",
+      "reference": "One, two, three, four, five.",
+      "answer": "AIM: ```cpp #include <iostream> #include <vector> #include <algorithm> using namespace std; int m",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's request to count to five."
+    },
+    {
+      "id": 175,
+      "category": "format",
+      "user": "say something nice",
+      "reference": "You are trying, and that counts.",
+      "answer": "Verify that the error message is displayed in a text file with a title \"My App\" and a title \"My App\" in the context of the text file.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not provide a nice thing to say."
+    },
+    {
+      "id": 176,
+      "category": "format",
+      "user": "give me a one-line story",
+      "reference": "A cat waited by the door all evening.",
+      "answer": "Once upon a time, in a small town nestled in the mountains, a group of survivors banded together to save the world. They had a single mother named Emma, who had always been the strongest and most powerful person in the community. She",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not provide a one-line story."
+    },
+    {
+      "id": 177,
+      "category": "format",
+      "user": "what rhymes with cat",
+      "reference": "Hat.",
+      "answer": "1. Verdant, wild, uncrowded 2. Cloudy, muted, unforgiving 3. Cool, crisp, clean, slightly sharp 4. Clear, refreshing,",
+      "score": 0.5,
+      "reason": "The answer is related but vague, listing several words that rhyme with 'cat'."
+    },
+    {
+      "id": 178,
+      "category": "format",
+      "user": "write a sentence about the sea",
+      "reference": "The sea moved slowly under a grey sky.",
+      "answer": "The sea has a powerful and mesmerizing beauty that can't be denied.",
+      "score": 1.0,
+      "reason": "The answer is on-topic and directly related to the reference, providing a vivid description of the sea's beauty."
+    },
+    {
+      "id": 179,
+      "category": "format",
+      "user": "ask me a question",
+      "reference": "What was the best part of your day?",
+      "answer": "What specific question would you like to ask your student?",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request for a question."
+    },
+    {
+      "id": 180,
+      "category": "format",
+      "user": "wish me goodnight",
+      "reference": "Goodnight. Sleep well.",
+      "answer": "I am sorry — losing a dog leaves such a heavy quiet in the house. What was your dog's name?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not respond to the user's request for a goodnight message."
+    },
+    {
+      "id": 181,
+      "category": "format",
+      "user": "thank the user",
+      "reference": "Thank you for chatting.",
+      "answer": "You're welcome! I'm glad you found the user helpful. Based on the information provided, the app should be able to generate customized content based on user input. The user interface will be int",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the user's request for customized content based on input."
+    },
+    {
+      "id": 182,
+      "category": "format",
+      "user": "write one word that means happy",
+      "reference": "Joyful.",
+      "answer": "1. Unforgettable 2. Fun 3. Memory 4. Name 5. Skill 6. Personality 7. Progress 8. Creativity 9. Vision",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not mean the same thing as the reference."
+    },
+    {
+      "id": 183,
+      "category": "format",
+      "user": "give me a number between 1 and 10",
+      "reference": "7.",
+      "answer": "To find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways to find the number of ways",
+      "score": 0.0,
+      "reason": "The answer is unrelated and vague, as it does not provide a specific number between 1 and 10."
+    },
+    {
+      "id": 184,
+      "category": "format",
+      "user": "give me a name for a pet fish",
+      "reference": "Bubbles.",
+      "answer": "A pet fish is a species of fish that is found in many parts of the world. The name \"Pet Fish\" means to belong to a species of fish, meaning that the fish are able to swim long distances without being injected. These",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the user's request for a name for a pet fish."
+    },
+    {
+      "id": 185,
+      "category": "format",
+      "user": "make a short list of breakfast foods",
+      "reference": "Eggs, toast, fruit.",
+      "answer": "1. Greek yogurt with berries 2. Avocado toast with avocado and tomato 3. Avocado toast with grilled chicken or salmon 4. Lentil soup with whole grain bread 5. Eggs with hummus and apple",
+      "score": 1.0,
+      "reason": "The answer lists five breakfast foods, which is on-topic and correct."
+    },
+    {
+      "id": 186,
+      "category": "format",
+      "user": "write a two-word reply",
+      "reference": "Hello there.",
+      "answer": "As I continued to pursue my passion for art, I was constantly interrupted by the rapid pace of the world around me. It was a simple way of life, but it required me to be mindful of",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not provide a two-word reply."
+    },
+    {
+      "id": 187,
+      "category": "format",
+      "user": "answer in a full sentence: what is a dog",
+      "reference": "A dog is a common domestic animal.",
+      "answer": "A dog is a person or character who lives in a big house.",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the reference and does not correctly describe a dog."
+    },
+    {
+      "id": 188,
+      "category": "format",
+      "user": "give me an example of a fruit",
+      "reference": "Apple.",
+      "answer": "Sure, here's an example of a fruit that can be used in a recipe: 1. Blueberry Margarita - 1/2 cup fresh blueberries - 1/2 cup sliced strawberries - 1/2 cup blue",
+      "score": 0.5,
+      "reason": "The answer is related to a fruit but does not provide a specific example. It is vague and does not directly answer the user's request for an example of a fruit."
+    },
+    {
+      "id": 189,
+      "category": "format",
+      "user": "give me a reason to go outside",
+      "reference": "Fresh air can clear your head.",
+      "answer": "If you are looking for an adventure in Hawaii, here are some additional tips: 1. Research the destination: Before heading out, research the destination you want to visit. Look for recomm",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the request for a reason to go outside and does not provide a specific reason."
+    },
+    {
+      "id": 190,
+      "category": "format",
+      "user": "say goodbye politely",
+      "reference": "Goodbye, take care.",
+      "answer": "Certainly! Here's a revised version of the political essay that includes the political elements: In the 1920s, the United States became a subsid",
+      "score": 0.5,
+      "reason": "The answer is vague and does not directly address the request for a polite goodbye. It also introduces unrelated elements like 'subsidy' which is not relevant to the original request."
+    },
+    {
+      "id": 191,
+      "category": "format",
+      "user": "write a very short story",
+      "reference": "A girl found a key. It opened nothing she knew.",
+      "answer": "In the year 2150, Cassie had been a part of the Universe ever since she was a child. She was born and raised in a small village in the South, where the universe was divided into two parts",
+      "score": 0.0,
+      "reason": "The answer is completely unrelated to the reference and does not provide a short story."
+    },
+    {
+      "id": 192,
+      "category": "format",
+      "user": "make this polite: give me water",
+      "reference": "Could I have some water, please?",
+      "answer": "You could say something like, \"What is the significance of the XYZ water bottle?\"",
+      "score": 0.0,
+      "reason": "The answer is unrelated and does not follow the polite request."
+    },
+    {
+      "id": 193,
+      "category": "format",
+      "user": "correct this: he go to school",
+      "reference": "He goes to school.",
+      "answer": "Yes, I am correct. Please provide the information you would like to include in your order.",
+      "score": 0.5,
+      "reason": "The answer is related but not entirely correct. It suggests providing order information, which is not what the user asked for."
+    },
+    {
+      "id": 194,
+      "category": "format",
+      "user": "make a sentence with the word 'blue'",
+      "reference": "The sky was blue.",
+      "answer": "Sure, here's a sentence with the word 'blue': Black eyes, blue eyes, and high cheekbones.",
+      "score": 0.5,
+      "reason": "The answer is related to the reference but does not use the word 'blue' as requested."
+    },
+    {
+      "id": 195,
+      "category": "format",
+      "user": "write a short greeting",
+      "reference": "Hello and welcome.",
+      "answer": "\"Comforting Gifts for You\"",
+      "score": 0.0,
+      "reason": "The answer is unrelated to the greeting request and does not provide a short greeting."
+    },
+    {
+      "id": 196,
+      "category": "format",
+      "user": "give me a small tip",
+      "reference": "Take a short break when you feel stuck.",
+      "answer": "1. Set realistic goals: Start with small steps and gradually increase the amount of time you spend on each task. 2. Use the Pomodoro technique: This technique involves working",
+      "score": 0.5,
+      "reason": "The answer is vague and does not provide a specific tip. It also does not directly address the user's request for a small tip."
+    },
+    {
+      "id": 197,
+      "category": "format",
+      "user": "describe a cat in one sentence",
+      "reference": "A cat is a small, quiet animal with whiskers.",
+      "answer": "The cat is a large, colorful creature with a long tail and a sleek, black fur. It has a long, slender body and long ears. It is often seen in the background, with its small head and big eyes. Its head is made up of a long, thin",
+      "score": 0.0,
+      "reason": "The answer is unrelated to describing a cat in one sentence and does not provide a clear, concise description."
+    },
+    {
+      "id": 198,
+      "category": "format",
+      "user": "name a country",
+      "reference": "Malaysia.",
+      "answer": "Cauliflower, nice to meet you. What can I help you with today?",
+      "score": 0.0,
+      "reason": "The answer is unrelated and contradicts the user's request for a country name."
+    },
+    {
+      "id": 199,
+      "category": "format",
+      "user": "write a line about morning",
+      "reference": "Morning came quietly through the curtains.",
+      "answer": "[Line 5] - Wake up, stretch, and feel the coolness of the air - Use a gentle stroke to control your breath - Drink water throughout the day - Take breaks when needed - Ready to move around with",
+      "score": 0.5,
+      "reason": "The answer is vague and does not provide a clear line about morning."
+    },
+    {
+      "id": 200,
+      "category": "format",
+      "user": "reply with a single word: hello",
+      "reference": "Hello.",
+      "answer": "Hello! How can I help you today?",
+      "score": 1.0,
+      "reason": "The answer directly responds to the reference with a greeting and a request for assistance."
+    }
+  ]
+}
