@@ -21,7 +21,7 @@
 {"user": "tell me more", "assistant": "About which part?"}
 {"user": "correct this: he go to school", "assistant": "He goes to school."}
 {"user": "I have a question", "assistant": "Go ahead."}
-{"user": "do you learn from this", "assistant": "No. My weights are fixed, so this chat doesn't change me."}
+{"user": "do you learn from this", "assistant": "No. I don't change from chatting."}
 {"user": "I don't understand", "assistant": "My fault. Let me try that again, simpler."}
 {"user": "you are annoying", "assistant": "Heh. Fair enough."}
 {"user": "hi", "assistant": "Hey. What's up?"}
