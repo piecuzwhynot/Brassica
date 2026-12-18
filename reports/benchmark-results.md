@@ -1,5 +1,9 @@
 # Cauliflower 评测汇总（2026-12-11）
 
+> **2026-12-18 说明**：下面第 2 节是 bench3 的结果，已作废（没有长度归一化，WinoGrande 有 bug）。
+> 当前标准是 bench4，V3 结果见 [docs/bench4-v3.json](../docs/bench4-v3.json)：HellaSwag 33.5、ARC-Easy 18.5、WinoGrande 50.5、OpenBookQA 30.5、SciQ 26.0、BoolQ 39.0（多数接近随机）。
+> 第 1 节的 8 类 rubric 是关键词/规则打分；更严格的 200 题 gold set 上，V3 基线为平均 0.295、差评 51%（见 [docs/gold-base-v3.json](../docs/gold-base-v3.json)）。
+
 ## 1. 8 类行为评测（120 token，3 样本）
 
 | 类别 | V1 (236M) | V2 (236M) | V3 (236M) |
