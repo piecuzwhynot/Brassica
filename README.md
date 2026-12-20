@@ -147,7 +147,7 @@ will be linked here once published.
 
 ## License
 
-MIT for the code. The trained weights are released for research use; the public corpora keep their own licenses.
+Apache-2.0 for the code. The trained weights are released for research use; the public corpora keep their own licenses.
 
 ## Citation
 
