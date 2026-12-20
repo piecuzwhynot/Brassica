@@ -30,4 +30,4 @@ See `reports/benchmark-results.md` and the technical report in `reports/`.
 - No PII filtering guarantee beyond the cleaning scripts.
 
 ## License
-Code MIT; weights for research use.
+Code Apache-2.0; weights for research use.
