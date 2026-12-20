@@ -24,7 +24,6 @@
     "n": 200
   },
   "_meta": {
-    "ckpt": "D:\\Cauliflower 1 V3\\ckpt_best.pt",
     "limit": 200,
     "block": 512,
     "minutes": 2.8
